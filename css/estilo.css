@@ -1,0 +1,24 @@
+header{position: fixed;
+width: 100%;
+z-index: 1;}
+
+header img{height: 80px;}
+
+h2{color:#fc3003;}
+
+h6{font-size: 10px;}
+
+footer{color:white;
+background: black;
+text-align: center;
+padding-top: 20px;
+padding-bottom: 20px;
+margin-top: 40px;}
+
+footer a{color:white;}
+
+footer a:hover{color:white;}
+
+#slider{padding-top: 100px;}
+
+#quemsomos, #produtos, #contato{padding-top: 172px;}
